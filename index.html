@@ -1,0 +1,137 @@
+﻿<!doctype html>
+<html>
+<head>
+    <title>SortoGraph</title>
+
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" type="text/css" href="main.css">  
+	<!-- Insert Favicon here. -->
+	<link rel="icon" type="image/png" href="logo.png">
+</head>
+
+<body>
+	<div id="container">
+		<div id="header">
+			<img src="header.png">
+		</div>
+		<input type="text" id="inputField" placeholder="Enter the numbers, Comma Separated">
+		<button id="randomizeNumber">Randomize Numbers</button>
+		<button id="randomizeString">Randomize Strings</button>
+		<div id="sortSection">
+			<div id="sortHeading"><h3>Sort Algorithms</h3></div>
+			<button id="insertionSort" class="sortButton">Insertion Sort</button>
+			<button id="selectionSort" class="sortButton">Selection Sort</button>
+			<button id="bubbleSort" class="sortButton">Bubble Sort</button>
+			<button id="mergeSort" class="sortButton">Merge Sort</button>
+			<button id="quickSort" class="sortButton">Quick Sort</button>
+		</div>		
+		<div id="searchSection">
+			<div id="searchHeading"><h3>Search Algorithms</h3></div>
+			<button id="linearSearch" class="searchButton">Linear Search</button>
+			<button id="binarySearchDivide" class="searchButton">Binary Search Divide & Conquer</button>
+			<button id="binarySearchRecursive" class="searchButton">Binary Search Recursive</button>
+		</div>
+		<div id="graphSection">
+			<button id="graphButton" class="graphButton">Graph Comparison</button>
+			<div id="graphModal" class="modalBG">
+				<div id="graphModalFG" class="modalFG">
+					<div id="graphScreenHeading">Graph Comaprison</div>
+					<div id="graphSort">
+						<div id="graphSortHeading">Sort Algorithms</div>
+						<div id="graphSortTop">
+							<div id="graphSortLeft"><!--
+								--><div id="sortLeft1" class="graphLeft"></div><!--
+								--><div id="sortLeft2" class="graphLeft"></div><!--
+								--><div id="sortLeft3" class="graphLeft"></div><!--
+								--><div id="sortLeft4" class="graphLeft"></div><!--
+								--><div id="sortLeft5" class="graphLeft"></div>
+							</div><!--
+							--><div id="graphSortMain">
+								<div id="graphInsertion" class="graphLine">Insertion</div>
+								<div id="graphSelection" class="graphLine">Selection</div>
+								<div id="graphBubble" class="graphLine">Bubble</div>
+								<div id="graphMerge" class="graphLine">Merge</div>
+								<div id="graphQuick" class="graphLine">Quick</div>
+							</div>
+						</div>
+						<div id="graphSortBottom"><!--
+							--><div id="sortBottom1" class="graphBottom"></div><!--
+							--><div id="sortBottom2" class="graphBottom"></div><!--
+							--><div id="sortBottom3" class="graphBottom"></div><!--
+							--><div id="sortBottom4" class="graphBottom"></div><!--
+							--><div id="sortBottom5" class="graphBottom"></div><!--
+							--><div id="sortBottom6" class="graphBottom"></div><!--
+							--><div id="sortBottom7" class="graphBottom"></div><!--
+							--><div id="sortBottom8" class="graphBottom"></div><!--
+							--><div id="sortBottom9" class="graphBottom"></div><!--
+							--><div id="sortBottom10" class="graphBottom"></div>
+							<div id="graphSortBottomNotes" class="graphBottomNotes">Time (in miliseconds)</div>
+							<div id="graphSortBottomHighest" class="graphBottomHighest">100</div>
+						</div>
+					</div>
+					<div id="graphSearch">
+						<div id="graphSearchHeading">Search Algorithms</div>
+						<div id="graphSearchTop">
+							<div id="graphSearchLeft">
+								<div id="searchLeft1" class="graphSearchLeft"></div><!--
+								--><div id="searchLeft2" class="graphSearchLeft"></div><!--
+								--><div id="searchLeft3" class="graphSearchLeft"></div>
+							</div><!--
+							--><div id="graphSearchMain">
+								<div id="graphLinear" class="graphLine"> Linear</div>
+								<div id="graphBinaryD" class="graphLine"> Binary DC</div>
+								<div id="graphBinaryR" class="graphLine"> Binary Rec</div>						
+							</div>
+						</div>
+						<div id="graphSearchBottom">
+							<div id="searchBottom1" class="graphBottom"></div><!--
+							--><div id="searchBottom2" class="graphBottom"></div><!--
+							--><div id="searchBottom3" class="graphBottom"></div><!--
+							--><div id="searchBottom4" class="graphBottom"></div><!--
+							--><div id="searchBottom5" class="graphBottom"></div><!--
+							--><div id="searchBottom6" class="graphBottom"></div><!--
+							--><div id="searchBottom7" class="graphBottom"></div><!--
+							--><div id="searchBottom8" class="graphBottom"></div><!--
+							--><div id="searchBottom9" class="graphBottom"></div><!--
+							--><div id="searchBottom10" class="graphBottom"></div>
+							<div id="graphSearchBottomNotes" class="graphBottomNotes">Time (in miliseconds)</div>
+							<div id="graphSearchBottomHighest" class="graphBottomHighest">100</div>
+						</div>
+					</div>
+					<!--<button id="graphSwitch">Switch to Search Graph</button> -->
+					<button id="graphBack">Back</button>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div id="sortModal" class="modalBG">
+		<div id="sortModalFG" class="modalFG">
+			<div id="sortResult">
+				<div id="sortResultHeading"></div>
+				<div id="sortResultUnsorted"></div>
+				<div id="sortResultSorted"></div>
+			</div>
+			<button id="sortBack">Back</button>
+		</div>
+	</div>
+		
+	<div id="searchModal" class="modalBG">
+		<div id="searchModalFG" class="modalFG">
+			<div id="searchScreen">
+				<input type="text" id="searchKey" placeholder="Your Key Here">
+				<select id="searchArray"></select>
+				<button id="searchButton">Search</button>
+				<div id="searchResult"></div>	
+				<button id="searchBack">Back</button>
+				<span id="searchFunction" hidden disabled></span>
+			</div>
+		</div>
+	</div>
+	
+	<script src="jquery.min.js"></script>
+	<script src="main.js"></script>
+</body>
+</html>

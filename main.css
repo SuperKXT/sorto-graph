@@ -1,0 +1,307 @@
+html {
+	
+}
+	
+body {
+    margin: 0;
+    padding: 0;
+	font-family: Franklin Gothic Medium, Geneva, sans-serif;
+}
+	
+#container {
+	width: 50vw;
+	background-color: white;
+	margin: 0 auto;
+}
+
+#header {
+	width: 60%;
+	margin: auto;
+	padding: 15px 0;
+}
+#header > img {
+	width: 100%;
+}
+
+input[type=text] {
+	width: 60%;
+	margin: 5px auto;
+	border: 1px solid #3658E0;
+	text-align: center;
+	color: #3658E0;
+	font-size: 1.1em;
+	display: block;
+	padding: 2px;
+	background-color: #gggggg;
+}
+
+#randomizeNumber, #randomizeString {
+	color: white;
+	background-color: #C74848;
+	border: none;
+	font-size: 1.1em;
+	display: block;
+	margin: 5px auto;
+	border-radius: 5px;
+	cursor: pointer;
+}
+#randomizeNumber:hover, #randomizeString:hover {
+	background-color: #E06B6B;
+}
+#randomizeNumber:active, #randomizeString:active {
+	background-color: #AD2929;
+}
+
+#sortSection, #searchSection, #graphSection {
+	width: 60%;
+	margin: auto;
+	margin-top: 20px;
+}
+
+#sortHeading, #searchHeading {
+	color: #3658E0;
+	width: 100%;
+	margin: auto;
+	text-align: center;
+}
+h3 {
+	margin: 0;
+	padding: 0;
+}
+
+#sortSection > button, #searchSection > button {
+	color: #C74848;
+	--background-color: #C9C9F5;
+	background-color: white;
+	border: 2px solid #C74848;
+	font-size: 1.2em;
+	display: block;
+	margin: 5px auto;
+	width: 100%;
+	cursor: pointer;
+	-webkit-transition-duration: 0.2s; /* Safari */
+    transition-duration: 0.2s;
+}
+#sortSection > button:hover, #searchSection > button:hover {
+	background-color: #C74848;
+	color: white;
+}
+#sortSection > button:active, #searchSection > button:active {
+	background-color: #AD2929;	
+}
+	
+#graphButton {
+	color: #3658E0;
+	background-color: #C9C9F5;
+	background-color: white;
+	border: 2px solid #3658E0;
+	font-size: 1.2em;
+	display: block;
+	margin: 5px auto;
+	width: 60%;
+	cursor: pointer;
+	-webkit-transition-duration: 0.2s; /* Safari */
+    transition-duration: 0.2s;
+}	
+#graphButton:hover {
+	background-color: #3658E0;
+	color: white;
+}
+#graphButton:active {
+	background-color: #142B87;		
+}
+
+#sortModal, #searchModal, #graphModal {
+	visibility: hidden;
+}
+
+.modalBG {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	background-color: #AD2929;
+}
+
+.modalFG {
+	position: relative;
+	width: 50vw;
+	height: 60vh;
+	background-color: white;
+	top: 20vh;
+	left: 25vw;
+}
+
+#sortResultHeading, #sortResultUnsorted, #sortResultSorted, #sortBack{
+	width: 60%;
+	font-size: 1.1em;
+	color: #3658E0;
+	margin: auto;
+	padding-top: 40px;
+	text-align: center;
+}
+#sortResultSorted, #sortResultUnsorted {
+	overflow-x: scroll;
+}
+
+#sortBack {
+	padding-top: 0;
+	margin-top:40px;
+}
+
+#searchScreen {
+	width: 60%;
+	color: #3658E0;
+	margin: auto;
+	text-align: center;
+	padding-top: 30px;
+}
+#searchKey, #searchArray, #searchButton, #searchResult, #searchBack {
+	margin-top: 30px;
+	width: 100%;
+	font-size: 1.1em;
+	color: #3658E0;
+	padding: 5px;
+	box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+}
+#searchResult {
+	border: 1px solid #3658E0;
+}
+
+#searchButton, #searchBack , #sortBack, #graphSwitch, #graphBack {
+	cursor: pointer;
+	color: #AD2929;
+	background: none;
+	border: none;
+	display: block;
+	border: 1px solid #AD2929;
+}
+#searchButton:hover, #searchBack:hover, #sortBack:hover, #graphSwitch:hover, #graphBack:hover {
+	background-color: #C74848;
+	color: white;	
+}
+#searchButton:active, #searchBack:active, #sortBack:active, #graphSwitch:active, #graphBack:active {
+	background-color: #AD2929;	
+}
+
+#graphModalFG {
+	padding-top: 1px;
+	height: 90vh;
+	top: 5vh;
+}
+
+#graphScreenHeading, #graphSort, #graphSearch, #graphBack, #graphSwitch {
+	width: 60%;
+	margin: auto;
+	margin-top: 30px;
+	text-align: center;
+	font-size: 1em;
+}
+
+#graphSort {
+	width: 80%;
+	height: 200px;
+	margin-bottom: 80px;
+}
+
+#graphSearch {
+	width: 80%;
+	height: 120px;
+	margin-bottom: 80px;
+}
+
+#graphSortTop{
+	width: 100%;
+	height: 190px;
+}
+
+#graphSearchTop  {
+	width: 100%;
+	height: 110px;
+}
+ 
+#graphSortLeft, #graphSearchLeft {
+	border-right: 1px solid #3658E0;
+	height: 100%;
+	width: 10px;
+	display: inline-block;
+	box-sizing: border-box;
+	vertical-align: top;
+}
+
+#graphSortMain, #graphSearchMain {
+	width: calc(100% - 10px);
+	height: 100%;
+	display: inline-block;
+	-float: right;
+	vertical-align: top;
+}
+
+#graphSortBottom, #graphSearchBottom {
+	border-top: 1px solid #3658E0;
+	width: calc(100% - 10px);
+	height: 10px;
+	float: right;
+	box-sizing: border-box;
+	display: block;
+}
+
+.graphLeft {
+	width: 100%;
+	height: 20%;
+	border-top: 1px solid #3658E0;
+	display: block;
+	box-sizing: border-box;
+}
+
+.graphSearchLeft {
+	width: 100%;
+	height: 33%;
+	border-top: 1px solid #3658E0;
+	display: block;
+	box-sizing: border-box;
+}
+
+.graphBottom {
+	height: 100%;
+	width: 10%;
+	float: right;
+	border-right: 1px solid #3658E0;
+	display: inline-block;
+	box-sizing: border-box;
+}
+
+#graphSortHeading, #graphSearchHeading {
+	font-size: 1.3em;
+	color: #3658E0;
+	margin-bottom: 20px;
+}
+
+#graphScreenHeading  {
+	color: #AD2929;
+	font-size: 1.3em;
+}
+
+.graphBottomHighest {
+	float: right;
+	color: #3658E0;
+}
+
+.graphBottomNotes {
+	float: left;
+	color: #AD2929;
+}
+
+.graphLine {
+	height: 20px;
+	margin-top: 9px;
+	margin-bottom: 18px;
+	color: #91a3ee;
+	font-size: 0.9em;
+	background-color: #AD2929; 
+	text-align: left;
+	width: 0;
+}
